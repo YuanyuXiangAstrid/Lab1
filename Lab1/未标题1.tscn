@@ -1,0 +1,72 @@
+[gd_scene load_steps=6 format=3 uid="uid://dra8yurmdba7s"]
+
+[ext_resource type="Texture2D" uid="uid://bhqxq7p6g1syu" path="res://picture/IMG_8171.JPG" id="1_nto52"]
+[ext_resource type="Texture2D" uid="uid://b081mbsl2vn6w" path="res://picture/鸟2-05.png" id="2_ng8ss"]
+[ext_resource type="Texture2D" uid="uid://c8ix2qsionarx" path="res://picture/鸟2-07.png" id="3_t272l"]
+[ext_resource type="Texture2D" uid="uid://bthvxq8d6go24" path="res://picture/雪花2-02.png" id="4_6mytl"]
+[ext_resource type="Texture2D" uid="uid://whdabagratle" path="res://picture/云.png" id="5_eglt1"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="main scene" type="Sprite2D" parent="."]
+position = Vector2(577, 324.5)
+scale = Vector2(0.47916666, 0.40562502)
+texture = ExtResource("1_nto52")
+
+[node name="Sprite Bird1" type="Sprite2D" parent="."]
+position = Vector2(520.00006, 338.00003)
+scale = Vector2(0.06258609, 0.062586084)
+texture = ExtResource("2_ng8ss")
+
+[node name="Sprite Bird2" type="Sprite2D" parent="."]
+position = Vector2(817.9999, 271)
+rotation = -0.20943952
+scale = Vector2(0.04010844, 0.040108442)
+texture = ExtResource("3_t272l")
+
+[node name="Sprite Bird3" type="Sprite2D" parent="."]
+position = Vector2(1032, 152)
+rotation = -0.4537856
+scale = Vector2(0.033197306, 0.033197306)
+texture = ExtResource("3_t272l")
+
+[node name="Sprite Bird4" type="Sprite2D" parent="."]
+position = Vector2(192.00002, 446.00003)
+rotation = 0.12915437
+scale = Vector2(0.04819347, 0.048193466)
+texture = ExtResource("3_t272l")
+
+[node name="Snow" type="Sprite2D" parent="."]
+position = Vector2(223.00006, 283)
+scale = Vector2(7.5416694, 7.5416694)
+texture = ExtResource("4_6mytl")
+
+[node name="cloud" type="Sprite2D" parent="."]
+position = Vector2(1132, 483.00003)
+scale = Vector2(0.13304213, 0.13304211)
+texture = ExtResource("5_eglt1")
+
+[node name="cloud2" type="Sprite2D" parent="."]
+position = Vector2(35.999996, 53.999996)
+scale = Vector2(0.1200091, 0.12000912)
+texture = ExtResource("5_eglt1")
+
+[node name="Snow2" type="Sprite2D" parent="."]
+position = Vector2(97, 571)
+scale = Vector2(5.3095236, 5.3095236)
+texture = ExtResource("4_6mytl")
+
+[node name="Snow3" type="Sprite2D" parent="."]
+position = Vector2(578, 78)
+scale = Vector2(5.6428566, 5.6428566)
+texture = ExtResource("4_6mytl")
+
+[node name="Snow4" type="Sprite2D" parent="."]
+position = Vector2(573, 597)
+scale = Vector2(3.9285715, 3.9285715)
+texture = ExtResource("4_6mytl")
+
+[node name="Snow5" type="Sprite2D" parent="."]
+position = Vector2(979.9999, 288)
+scale = Vector2(3.6428568, 3.6428568)
+texture = ExtResource("4_6mytl")
