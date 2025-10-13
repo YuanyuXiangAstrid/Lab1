@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://dra8yurmdba7s"]
+
+[ext_resource type="Texture2D" uid="uid://bhqxq7p6g1syu" path="res://picture/IMG_8171.JPG" id="1_nto52"]
+[ext_resource type="PackedScene" path="res://sprite_bird_1.tscn" id="2_nto52"]
+[ext_resource type="PackedScene" uid="uid://8ap8souwlnej" path="res://sprite_bird_2.tscn" id="3_ng8ss"]
+[ext_resource type="PackedScene" uid="uid://bteg7csybfbda" path="res://cloud.tscn" id="4_t272l"]
+[ext_resource type="PackedScene" uid="uid://6x8yydmvkqri" path="res://snow.tscn" id="5_6mytl"]
+
+[node name="Bird Dream" type="Node2D"]
+
+[node name="main scene（background）" type="Sprite2D" parent="."]
+position = Vector2(577, 324.5)
+scale = Vector2(0.47916666, 0.40562502)
+texture = ExtResource("1_nto52")
+
+[node name="Sprite Bird1" parent="." instance=ExtResource("2_nto52")]
+position = Vector2(520.00006, 338.00003)
+
+[node name="Sprite Bird2" parent="." instance=ExtResource("3_ng8ss")]
+position = Vector2(817.9999, 271)
+
+[node name="Sprite Bird3" parent="." instance=ExtResource("3_ng8ss")]
+position = Vector2(209.00002, 459.00003)
+rotation = 0.048869222
+scale = Vector2(0.049604528, 0.049022432)
+
+[node name="Sprite Bird5" parent="." instance=ExtResource("3_ng8ss")]
+position = Vector2(1027, 150.99998)
+rotation = -0.40317103
+
+[node name="cloud" parent="." instance=ExtResource("4_t272l")]
+position = Vector2(1132, 483.00003)
+
+[node name="cloud3" parent="." instance=ExtResource("4_t272l")]
+position = Vector2(6.9999924, 47)
+scale = Vector2(0.12869723, 0.12869722)
+
+[node name="Snow" parent="." instance=ExtResource("5_6mytl")]
+position = Vector2(223.00006, 283)
+
+[node name="Snow6" parent="." instance=ExtResource("5_6mytl")]
+position = Vector2(574.40625, 78.40624)
+scale = Vector2(7.1994066, 7.1994066)
+
+[node name="Snow7" parent="." instance=ExtResource("5_6mytl")]
+position = Vector2(95.906235, 567.90625)
+scale = Vector2(5.342263, 5.342263)
+
+[node name="Snow8" parent="." instance=ExtResource("5_6mytl")]
+position = Vector2(571.90625, 598.90625)
+scale = Vector2(3.7232149, 3.7232149)
+
+[node name="Snow9" parent="." instance=ExtResource("5_6mytl")]
+position = Vector2(979.9062, 286.90622)
+scale = Vector2(3.2470217, 3.2470217)

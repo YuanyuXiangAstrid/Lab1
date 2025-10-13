@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://6x8yydmvkqri"]
+
+[ext_resource type="Texture2D" uid="uid://bthvxq8d6go24" path="res://picture/雪花2-02.png" id="1_nqr5d"]
+
+[node name="Snow" type="Sprite2D"]
+scale = Vector2(7.5416694, 7.5416694)
+texture = ExtResource("1_nqr5d")

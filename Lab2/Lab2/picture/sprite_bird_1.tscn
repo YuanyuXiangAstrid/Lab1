@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://bw5uc37ciq7pc"]
+
+[ext_resource type="Texture2D" uid="uid://b081mbsl2vn6w" path="res://picture/鸟2-05.png" id="1_al4cv"]
+[ext_resource type="Script" uid="uid://c2nes8aerlb8t" path="res://sprite_bird_1.gd" id="2_7e5df"]
+
+[node name="Sprite Bird1" type="Sprite2D"]
+scale = Vector2(0.06258609, 0.062586084)
+texture = ExtResource("1_al4cv")
+script = ExtResource("2_7e5df")
